@@ -22,6 +22,6 @@ mimalloc = { version = "0.1.43", features = [
 ], default-features = false }
 
 [target.'cfg(all(target_os = "linux", target_env = "gnu", target_arch = "arm"))'.dependencies]
-tikv-jemallocator = { version = "0.5", features = [
+tikv-jemallocator = { version = "0.7", features = [
   "disable_initial_exec_tls",
 ], default-features = false }
